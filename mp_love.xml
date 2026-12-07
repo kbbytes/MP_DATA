@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mpLove>
     <!-- Use YYYY-MM-DD or YYYY/MM/DD. The greeting unlocks on this date and later. -->
-    <birthdayDate>2026-12-09</birthdayDate>
+    <birthdayDate>2026-12-13</birthdayDate>
     <!-- Supported values: en, fa -->
     <language>fa</language>
     <!-- Repository-relative WAV path, or a full HTTPS URL. -->
