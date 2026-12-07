@@ -1,9 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mpLove>
     <!-- Use YYYY-MM-DD or YYYY/MM/DD. The greeting unlocks on this date and later. -->
-    <birthdayDate>2026-08-12</birthdayDate>
+    <birthdayDate>2026-12-09</birthdayDate>
     <!-- Supported values: en, fa -->
     <language>fa</language>
-    <!-- Relative to the root of the MP_DATA repository, or provide a full HTTPS URL. -->
+    <!-- Repository-relative WAV path, or a full HTTPS URL. -->
     <birthdaySound>assets/audio/happy_birthday.wav</birthdaySound>
+    <!-- Text is typed onto the birthday scroll. Use XML entities such as &amp; for special characters. -->
+    <greetingEn>Happy Birthday, my love!
+
+May your day be filled with joy, laughter, and all the love you give to everyone around you.
+
+With all my heart,
+Your Mohammad</greetingEn>
+    <greetingFa>تولدت مبارک عشق من!
+
+امیدوارم روزت پر از شادی، خنده و عشقی باشد که همیشه به اطرافیانت می‌بخشی.
+
+با تمام قلبم،
+محمدت</greetingFa>
 </mpLove>
