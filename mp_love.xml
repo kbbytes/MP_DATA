@@ -1,22 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mpLove>
-    <!-- Use YYYY-MM-DD or YYYY/MM/DD. The greeting unlocks on this date and later. -->
+    <!-- Use YYYY-MM-DD or YYYY/MM/DD. The birthday scroll opens on this date and later. -->
     <birthdayDate>2026-12-13</birthdayDate>
+
     <!-- Supported values: en, fa -->
     <language>fa</language>
-    <!-- Repository-relative WAV path, or a full HTTPS URL. -->
+
+    <!-- Repository-relative WAV path or a complete HTTPS URL. -->
     <birthdaySound>assets/audio/happy_birthday.wav</birthdaySound>
-    <!-- Text is typed onto the birthday scroll. Use XML entities such as &amp; for special characters. -->
-    <greetingEn>Happy Birthday, my love!
 
-May your day be filled with joy, laughter, and all the love you give to everyone around you.
+    <!-- Escape XML characters (for example, write &amp; for &) or use CDATA. -->
+    <greetingEn><![CDATA[Happy birthday to the love of my life, my dearest Pariya!
 
-With all my heart,
-Your Mohammad</greetingEn>
-    <greetingFa>تولدت مبارک عشق من!
+May this new year bring you bright days, peaceful moments, laughter, and every beautiful thing your heart is wishing for. You make my life warmer just by being in it, and I am grateful for every moment we share.
 
-امیدوارم روزت پر از شادی، خنده و عشقی باشد که همیشه به اطرافیانت می‌بخشی.
+May you always feel cherished, today and every day.
 
-با تمام قلبم،
-محمدت</greetingFa>
+With all my love,
+Mohammad]]></greetingEn>
+
+    <greetingFa><![CDATA[تولدت مبارک، پریای نازنینم؛ عشقِ زندگی من!
+
+امیدوارم سال تازه‌ی زندگیت پر از روزهای روشن، آرامش، خنده و رسیدن به آرزوهای قشنگت باشد. بودنت زندگی‌ام را گرم‌تر و زیباتر می‌کند و برای تک‌تک لحظه‌هایی که کنار هم داریم، از ته دل خوشحالم.
+
+امروز و همیشه، امیدوارم بدانی چقدر دوست‌داشتنی و عزیزی.
+
+با تمام عشق،
+محمد]]></greetingFa>
 </mpLove>
